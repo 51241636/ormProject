@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane minHeight="667.0" minWidth="1100.0" prefHeight="400.0" prefWidth="600.0" style="-fx-background-color: black;" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.orm_project01.Controller.MainMenuController">
+    <children>
+        <AnchorPane layoutX="-3.0" prefHeight="667.0" prefWidth="222.0" style="-fx-background-color: linear-gradient(to right, #0a0f2c 0%, #050816 50%, #000000 100%); -fx-background-radius: 50;">
+            <children>
+                <VBox layoutX="-3.0" layoutY="99.0" prefHeight="491.0" prefWidth="242.0">
+                    <children>
+                        <Button fx:id="patientMng" mnemonicParsing="false" onAction="#patientMng" prefHeight="45.0" prefWidth="213.0" style="-fx-background-color: none; -fx-background-radius: 20; -fx-border-radius: 20; -fx-border-color: white;" text="Patient Manage" textFill="#f3f4f6">
+                            <VBox.margin>
+                                <Insets left="15.0" top="10.0" />
+                            </VBox.margin>
+                            <font>
+                                <Font name="System Bold" size="17.0" />
+                            </font>
+                            <graphic>
+                                <ImageView fitHeight="24.0" fitWidth="24.0" pickOnBounds="true" preserveRatio="true" />
+                            </graphic>
+                        </Button>
+                        <Button fx:id="poManage" mnemonicParsing="false" onAction="#programmeMng" prefHeight="46.0" prefWidth="213.0" style="-fx-border-color: white; -fx-background-color: transparent; -fx-background-radius: 20; -fx-border-radius: 20;" styleClass="round-button" text="Programme Manage" textFill="#f3f4f6">
+                            <VBox.margin>
+                                <Insets left="15.0" top="10.0" />
+                            </VBox.margin>
+                            <font>
+                                <Font name="System Bold" size="17.0" />
+                            </font>
+                            <graphic>
+                                <ImageView fitHeight="24.0" fitWidth="24.0" pickOnBounds="true" preserveRatio="true" />
+                            </graphic>
+                        </Button>
+                        <Button fx:id="paymentMng" mnemonicParsing="false" onAction="#paymentMng" prefHeight="45.0" prefWidth="213.0" style="-fx-border-color: white; -fx-background-color: transparent; -fx-background-radius: 20; -fx-border-radius: 20;" styleClass="round-button" text="Payment Mange" textFill="WHITE">
+                            <font>
+                                <Font name="System Bold" size="17.0" />
+                            </font>
+                            <VBox.margin>
+                                <Insets left="15.0" top="10.0" />
+                            </VBox.margin>
+                        </Button>
+                  <Button fx:id="theropist" mnemonicParsing="false" onAction="#therapistMng" prefHeight="45.0" prefWidth="213.0" style="-fx-border-color: white; -fx-background-color: transparent; -fx-background-radius: 20; -fx-border-radius: 20;" styleClass="round-button" text="Theropiest Manage" textFill="WHITE">
+                     <font>
+                        <Font name="System Bold" size="17.0" />
+                     </font>
+                     <VBox.margin>
+                        <Insets left="15.0" top="10.0" />
+                     </VBox.margin>
+                  </Button>
+                  <Button fx:id="session" mnemonicParsing="false" onAction="#theropySessionMng" prefHeight="45.0" prefWidth="213.0" style="-fx-border-color: white; -fx-background-color: transparent; -fx-background-radius: 20; -fx-border-radius: 20;" styleClass="round-button" text="Session Manage" textFill="WHITE">
+                     <font>
+                        <Font name="System Bold" size="17.0" />
+                     </font>
+                     <VBox.margin>
+                        <Insets left="15.0" top="10.0" />
+                     </VBox.margin>
+                  </Button>
+                  <Button fx:id="register" mnemonicParsing="false" onAction="#registerMng" prefHeight="45.0" prefWidth="213.0" style="-fx-border-color: white; -fx-background-color: transparent; -fx-background-radius: 20; -fx-border-radius: 20;" styleClass="round-button" text="Register Users" textFill="WHITE">
+                     <font>
+                        <Font name="System Bold" size="17.0" />
+                     </font>
+                     <VBox.margin>
+                        <Insets left="15.0" top="10.0" />
+                     </VBox.margin>
+                  </Button>
+                  <Button fx:id="signOut" mnemonicParsing="false" onAction="#signOut" prefHeight="45.0" prefWidth="213.0" style="-fx-border-color: white; -fx-background-color: transparent; -fx-background-radius: 20; -fx-border-radius: 20;" styleClass="round-button" text="Sign Out" textFill="WHITE">
+                     <font>
+                        <Font name="System Bold" size="17.0" />
+                     </font>
+                     <VBox.margin>
+                        <Insets left="15.0" top="200.0" />
+                     </VBox.margin>
+                  </Button>
+                    </children>
+                </VBox>
+                <ImageView fitHeight="77.0" fitWidth="227.0" layoutX="8.0" layoutY="10.0" pickOnBounds="true" preserveRatio="true" />
+                <Label layoutX="15.0" layoutY="14.0" prefHeight="77.0" prefWidth="213.0" style="-fx-background-color: transparent; -fx-background-radius: 20;" text="    Welcome Back" textAlignment="CENTER" textFill="#f5eaea">
+                    <font>
+                        <Font name="System Bold" size="22.0" />
+                    </font>
+                </Label>
+            </children>
+        </AnchorPane>
+        <VBox layoutX="243.0" layoutY="646.0" prefHeight="21.0" prefWidth="860.0" />
+        <AnchorPane fx:id="mainContent" layoutX="236.0" layoutY="-1.0" prefHeight="645.0" prefWidth="860.0" stylesheets="@palletApplication.css">
+         <children>
+                <Label fx:id="ownerName" layoutX="1.0" layoutY="634.0" prefHeight="21.0" prefWidth="856.0" style="-fx-background-color: black; -fx-border-color: white;" text="                                                       Health_Therapy_Center" textAlignment="CENTER" textFill="#f24400">
+                    <font>
+                        <Font name="System Bold Italic" size="20.0" />
+                    </font>
+                </Label>
+         </children></AnchorPane>
+    </children>
+</AnchorPane>
